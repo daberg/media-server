@@ -1,0 +1,5 @@
+.env
+config/
+*.conf
+*.log
+.DS_Store
